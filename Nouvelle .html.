@@ -1,22 +1,75 @@
 
-Mouvement des citoyens pour le Développement ( MOCED )
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nòt Senpati ak Kondoleyans - MOCED</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #222;
+      line-height: 1.8;
+      margin: 0;
+      padding: 20px;
+    }
+    .contenu {
+      max-width: 850px;
+      margin: 30px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px #0001;
+    }
+    h1 {
+      color: #075b38;
+      text-align: center;
+    }
+    h2 {
+      text-align: center;
+      color: #222;
+    }
+    .sujet {
+      font-weight: bold;
+    }
+    .signature {
+      margin-top: 30px;
+      font-weight: bold;
+    }
+    a {
+      color: #075b38;
+    }
+  </style>
+</head>
+<body>
+  <main class="contenu">
+    <h1>Mouvement des citoyens pour le Développement (MOCED)</h1>
 
-NÒT SENPATI AK KONDOLYANS
-Sijè: Ekspresyon senpati ak kondoleyans.
+    <h2>NÒT SENPATI AK KONDOLYANS</h2>
 
-Se avèk anpil tristès ak gwo emosyon òganizasyon MOCED ap viv ensidan trajik ki pase nan komin Tigwav la nan sware 23 desanm 2026, ant 9h ak 10h PM, kote yon kamyon pran dife, sa ki lakòz gwo dega materyèl ansanm ak pèt lavi moun.
+    <p class="sujet">Sijè: Ekspresyon senpati ak kondoleyans.</p>
 
-Nan sikonstans douloure sa a, MOCED vle eksprime tout senpati li ak solidarite li anvè tout moun ki viktim nan dram sa a, sitou sila yo ki sibi pèt materyèl ak domaj nan lavi yo.
+    <p>Se avèk anpil tristès ak gwo emosyon òganizasyon MOCED ap viv ensidan trajik ki pase nan komin Tigwav la nan sware 23 desanm 2026, ant 9h ak 10h PM, kote yon kamyon pran dife, sa ki lakòz gwo dega materyèl ansanm ak pèt lavi moun.</p>
 
-Nou voye kondoleyans ki pi sensè nou bay fanmi moun ki pèdi lavi yo. Nou pataje lapenn ak soufrans yo nan moman difisil sa a, epi nou swete yo jwenn fòs, kouraj ak konsolasyon pou travèse gwo eprèv sa a.
+    <p>Nan sikonstans douloure sa a, MOCED vle eksprime tout senpati li ak solidarite li anvè tout moun ki viktim nan dram sa a, sitou sila yo ki sibi pèt materyèl ak domaj nan lavi yo.</p>
 
-MOCED pwofite okazyon sa a pou l eksprime solidarite li ak tout moun ki afekte dirèkteman oswa endirèkteman nan dram sa a. Nou swete tou tout moun ki blese oswa ki viktim jwenn swen ak akonpayman nesesè.
+    <p>Nou voye kondoleyans ki pi sensè nou bay fanmi moun ki pèdi lavi yo. Nou pataje lapenn ak soufrans yo nan moman difisil sa a, epi nou swete yo jwenn fòs, kouraj ak konsolasyon pou travèse gwo eprèv sa a.</p>
 
-Nan moman kote doulè ak tristès anvayi kominote a, nou kwè solidarite, inite ak sipò youn pou lòt se pi gwo fòs nou genyen pou fè fas ak sitiyasyon difisil sa yo.
+    <p>MOCED pwofite okazyon sa a pou l eksprime solidarite li ak tout moun ki afekte dirèkteman oswa endirèkteman nan dram sa a. Nou swete tou tout moun ki blese oswa ki viktim jwenn swen ak akonpayman nesesè.</p>
 
-MOCED kanpe bò kote tout viktim yo ak fanmi ki nan dèy yo.
+    <p>Nan moman kote doulè ak tristès anvayi kominote a, nou kwè solidarite, inite ak sipò youn pou lòt se pi gwo fòs nou genyen pou fè fas ak sitiyasyon difisil sa yo.</p>
 
-Senpati ak solidarite,
-KOMITE MOCED
-Tel: +1809 321 5359
-email: mocedayiti@gmail.com
+    <p>MOCED kanpe bò kote tout viktim yo ak fanmi ki nan dèy yo.</p>
+
+    <div class="signature">
+      <p>Senpati ak solidarite,<br>
+      KOMITE MOCED</p>
+      <p>Tel: +1809 321 5359<br>
+      Email: <a href="mailto:mocedayiti@gmail.com">mocedayiti@gmail.com</a></p>
+    </div>
+
+    <p><a href="index.html">← Retounen sou paj dakèy MOCED</a></p>
+  </main>
+</body>
+</html>
